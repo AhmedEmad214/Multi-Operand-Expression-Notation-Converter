@@ -1,0 +1,6 @@
+************************************* Invoked: Sat Dec 6 18:41:38 2025
+[0] Arguments: C:\Users\ae912\OneDrive\Desktop\fall 25\applied data\project\msys2-x86_64-20250830.exe
+[11] Operations sanity check succeeded.
+[12] Warning: Cannot create lock file "C:\Users\ae912\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[51] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.
